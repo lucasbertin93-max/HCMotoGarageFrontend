@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode Defaults */
+    --background: #F3F4F6;
+    /* Gray-100 */
+    --surface: #FFFFFF;
+    /* White */
+    --card: #FFFFFF;
+    --text: #1F2937;
+    /* Gray-800 */
+    --text-muted: #6B7280;
+    /* Gray-500 */
+    --border: #E5E7EB;
+    /* Gray-200 */
+    --primary: #F97316;
+    /* Orange-500 */
+    --primary-foreground: #FFFFFF;
+
+    /* Input/Select specifics */
+    --input: #FFFFFF;
+    --input-border: #D1D5DB;
+    /* Gray-300 */
+  }
+
+  .dark {
+    /* Dark Mode Overrides */
+    --background: #121212;
+    --surface: #1E1E1E;
+    --card: #1E1E1E;
+    --text: #F9FAFB;
+    /* Gray-50 */
+    --text-muted: #D1D5DB;
+    /* Gray-300 - lighter for better contrast */
+    --border: #27272A;
+    /* Zinc-800 */
+    --primary: #F97316;
+    --primary-foreground: #FFFFFF;
+
+    --input: #121212;
+    --input-border: #3F3F46;
+    --bg-muted: rgba(0, 0, 0, 0.3);
+    --row-hover: rgba(255, 255, 255, 0.05);
+  }
+}
+
+body {
+  @apply bg-background text-text transition-colors duration-300;
+}
